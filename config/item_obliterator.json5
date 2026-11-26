@@ -59,7 +59,10 @@
     "createsifter:advanced_brass_mesh",
     "createsifter:advanced_custom_mesh",
     "thermal:quartz_gear",
-    "thermal:ruby_gear"
+    "thermal:ruby_gear",
+    "extendedcrafting:crystaltine_catalyst",
+    "extendedcrafting:ender_catalyst",
+    "mekanism:module_vein_mining_unit"
   ],
   // -----------------------------------------------------------
   // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
