@@ -91,4 +91,8 @@ ServerEvents.tags('item', event => {
         event.add(`forge:raw_materials/${r}`, `kubejs:raw_${r}`);
     });
     event.add('forge:rubber', 'thermal:cured_rubber');
+
+    event.add('kubejs:basic_generators', [
+        'mekanismgenerators:heat_generator'
+    ]);
 });
