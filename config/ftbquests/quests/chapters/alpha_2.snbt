@@ -3871,6 +3871,26 @@
 			x: 1.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["6551C7B584F3DB74"]
+			id: "24DF391EBC390D8A"
+			secret: true
+			size: 0.01d
+			tasks: [{
+				id: "6540A8E79ADA5CA2"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "kubejs:basic_generators"
+					}
+				}
+				title: "Craft a Basic Generator"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
 	]
 	title: "Alpha"
 }

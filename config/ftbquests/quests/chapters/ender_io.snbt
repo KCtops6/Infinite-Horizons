@@ -836,7 +836,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["32F8E2E74FCDC054"]
 			id: "4DF9E51604FF4933"
 			tasks: [{
 				id: "2722415DA9D2AA8B"

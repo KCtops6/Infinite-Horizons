@@ -8,6 +8,10 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [
+				"3949B38795D8BB00"
+				"700D0FB31E0D600E"
+			]
 			id: "2882A42805E374D4"
 			rewards: [{
 				id: "6098EE388CB1BDFA"
@@ -35,7 +39,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["05E58EA5DCD7831E"]
+			dependencies: [
+				"05E58EA5DCD7831E"
+				"6540A8E79ADA5CA2"
+			]
 			id: "315D3F62A88A7532"
 			tasks: [{
 				id: "758EFB2A6AF3AE58"

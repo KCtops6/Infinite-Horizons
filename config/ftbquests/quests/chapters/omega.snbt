@@ -9,6 +9,12 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [
+				"55EC37BE79F13790"
+				"57F55642C3A462E9"
+				"02AF8D363D8A7406"
+				"700D0FB31E0D600E"
+			]
 			id: "64A5F87B83220C96"
 			tasks: [{
 				id: "1FF76FABF7AA651A"
@@ -154,8 +160,8 @@
 				item: "extendedcrafting:ultimate_component"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 4.0d
+			x: 7.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["459C67AFBCDC881F"]
@@ -208,8 +214,8 @@
 				item: "extendedcrafting:ultimate_catalyst"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.0d
+			x: 8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["19D031C39461430F"]
@@ -219,8 +225,8 @@
 				item: "extendedcrafting:ultimate_table"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 4.0d
+			x: 9.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -674,6 +680,7 @@
 		}
 		{
 			dependencies: ["3A0FBEE8D6D29D3D"]
+			hide_dependent_lines: true
 			id: "7DA2B0F082026796"
 			rewards: [
 				{
@@ -757,17 +764,6 @@
 			}]
 			x: 11.5d
 			y: 0.0d
-		}
-		{
-			dependencies: ["43D5CAB8C6E2D7F1"]
-			id: "067B1F6FB55E8A18"
-			tasks: [{
-				id: "1CFFF90B22401D73"
-				item: "extendedcrafting:enhanced_redstone_catalyst"
-				type: "item"
-			}]
-			x: 11.5d
-			y: -1.0d
 		}
 		{
 			dependencies: ["3F473B650E6B1D60"]
@@ -891,6 +887,7 @@
 			dependencies: [
 				"2E2D410E17512200"
 				"2FE7AB3241C1342E"
+				"7DA2B0F082026796"
 			]
 			id: "1AB1AA448189839D"
 			tasks: [{
@@ -905,6 +902,7 @@
 			dependencies: [
 				"2E2D410E17512200"
 				"202753F234C4D2D2"
+				"7DA2B0F082026796"
 			]
 			id: "6D45754AEA9B09DD"
 			tasks: [{
@@ -916,7 +914,10 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["78E04C488ED7B83D"]
+			dependencies: [
+				"78E04C488ED7B83D"
+				"7DA2B0F082026796"
+			]
 			id: "0B3C7E69BF90AF72"
 			tasks: [{
 				id: "6DBBEC331630B871"
@@ -927,7 +928,10 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["40AF5BF7698F93C0"]
+			dependencies: [
+				"40AF5BF7698F93C0"
+				"7DA2B0F082026796"
+			]
 			id: "5A22C313978C9305"
 			tasks: [{
 				id: "40F01260562073C0"
@@ -938,6 +942,7 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["7DA2B0F082026796"]
 			id: "3204AE3BB90D13AE"
 			tasks: [{
 				id: "1D32C61CF579A2AF"
@@ -959,7 +964,10 @@
 			y: 10.0d
 		}
 		{
-			dependencies: ["2465DBD16F3EC4D3"]
+			dependencies: [
+				"2465DBD16F3EC4D3"
+				"7DA2B0F082026796"
+			]
 			id: "50D1E00FDCD01D79"
 			tasks: [{
 				id: "103FB7215361A3A7"

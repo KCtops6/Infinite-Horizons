@@ -324,36 +324,6 @@
 		{
 			dependencies: [
 				"295561F15C06F5FD"
-				"2260AD2796A36C0F"
-			]
-			hide_dependency_lines: true
-			icon: "mysticalagriculture:awakening_altar"
-			id: "34C384D547EBFA8B"
-			tasks: [
-				{
-					id: "5E2437A9C7D830BE"
-					item: "mysticalagriculture:awakening_altar"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "7840F67FFF8A634D"
-					item: "mysticalagriculture:awakening_pedestal"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "673632CB0F567931"
-					item: "mysticalagriculture:essence_vessel"
-					type: "item"
-				}
-			]
-			x: 30.0d
-			y: -1.0d
-		}
-		{
-			dependencies: [
-				"295561F15C06F5FD"
 				"6D6B0A6959CBA46A"
 			]
 			id: "3BAEE98AF9C95F3C"
@@ -6525,6 +6495,36 @@
 				type: "item"
 			}]
 			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"295561F15C06F5FD"
+				"2260AD2796A36C0F"
+			]
+			hide_dependency_lines: true
+			icon: "mysticalagriculture:awakening_altar"
+			id: "34C384D547EBFA8B"
+			tasks: [
+				{
+					id: "5E2437A9C7D830BE"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7840F67FFF8A634D"
+					item: "mysticalagriculture:awakening_pedestal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "673632CB0F567931"
+					item: "mysticalagriculture:essence_vessel"
+					type: "item"
+				}
+			]
+			x: 30.0d
 			y: -1.0d
 		}
 	]

@@ -2041,6 +2041,17 @@
 			x: 9.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["0AC851170B41AD02"]
+			id: "61E0345D4D0CCE5A"
+			tasks: [{
+				id: "3367F60D0D8274EF"
+				item: "infinite_resources:osmium_ingot"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
 	]
 	title: "Beta"
 }
