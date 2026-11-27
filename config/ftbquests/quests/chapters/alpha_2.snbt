@@ -775,7 +775,7 @@
 				item: "minecraft:netherite_ingot"
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18.5d
 			y: -4.0d
 		}
 		{
@@ -798,8 +798,8 @@
 				item: "ironfurnaces:netherite_furnace"
 				type: "item"
 			}]
-			x: 18.0d
-			y: -4.75d
+			x: 17.75d
+			y: -4.5d
 		}
 		{
 			dependencies: ["0AC851170B41AD02"]
@@ -1258,8 +1258,8 @@
 				item: "minecraft:lodestone"
 				type: "item"
 			}]
-			x: 19.0d
-			y: -4.0d
+			x: 18.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3FE3424A09F9D5F0"]
@@ -3890,6 +3890,74 @@
 			}]
 			x: -3.0d
 			y: -3.5d
+		}
+		{
+			dependencies: ["6014A13DF01D4487"]
+			id: "5E04C398E58C762F"
+			tasks: [{
+				id: "270985E6C231D61E"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 19.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6014A13DF01D4487"]
+			id: "7466BF53D352A74F"
+			tasks: [{
+				id: "6B0E37A6F5E6E58E"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 17.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6014A13DF01D4487"]
+			id: "664B7C0DC0549914"
+			tasks: [{
+				id: "73D410605FC402AA"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_leggings"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 18.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6014A13DF01D4487"]
+			id: "21909458E2786A1E"
+			tasks: [{
+				id: "78E609B322D79A44"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 19.5d
+			y: -3.0d
 		}
 	]
 	title: "Alpha"

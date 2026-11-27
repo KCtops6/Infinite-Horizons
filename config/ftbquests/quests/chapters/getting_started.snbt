@@ -284,7 +284,7 @@
 		{
 			dependencies: [
 				"0B0664C08BB997BB"
-				"3D4CDA0CD2A9EB76"
+				"7B714FDA5A721043"
 			]
 			hide_dependent_lines: true
 			id: "719E9DF28F7C54E2"
@@ -297,7 +297,7 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["3D4CDA0CD2A9EB76"]
+			dependencies: ["020550EC87A42A30"]
 			hide_dependent_lines: true
 			id: "0F10340208F619F7"
 			tasks: [{
@@ -310,8 +310,8 @@
 		}
 		{
 			dependencies: [
-				"3D4CDA0CD2A9EB76"
 				"1699001DFD79CE62"
+				"020550EC87A42A30"
 			]
 			hide_dependent_lines: true
 			id: "1E3C8154AFE8CCAB"
@@ -545,8 +545,9 @@
 		}
 		{
 			dependencies: [
-				"2A53254A678BE73E"
 				"0AC851170B41AD02"
+				"10E092663124DD60"
+				"1331471FF6328FFD"
 			]
 			id: "774C49D02530F062"
 			tasks: [{
@@ -558,8 +559,89 @@
 				}
 				type: "item"
 			}]
-			x: 1.0d
-			y: -3.0d
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5BA147FE78FDCDA5"
+				"2A53254A678BE73E"
+			]
+			id: "6864C12C59C8144C"
+			tasks: [{
+				id: "1C4FC4DBE7360EDF"
+				item: "gtceu:copper_single_wire"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"701A6D48FCEE7769"
+				"3CB2BFF30BA3EF65"
+				"47E9374FF7B69B0B"
+			]
+			dependency_requirement: "one_completed"
+			id: "5BA147FE78FDCDA5"
+			tasks: [{
+				id: "6B3E43BDD7AD9F7C"
+				item: "infinite_resources:copper_plate"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6864C12C59C8144C"]
+			id: "10E092663124DD60"
+			tasks: [{
+				id: "2D757CCCA8DF8B8A"
+				item: "gtceu:fine_copper_wire"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3B795114330750C7"
+				"1EBCE448E55DF404"
+			]
+			dependency_requirement: "one_completed"
+			id: "1331471FF6328FFD"
+			tasks: [{
+				id: "3D29E8DB167F260E"
+				item: "infinite_resources:bronze_rod"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"3D4CDA0CD2A9EB76"
+				"47E9374FF7B69B0B"
+			]
+			id: "7B714FDA5A721043"
+			tasks: [{
+				id: "333CAED492F420FD"
+				item: "infinite_resources:bronze_plate"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7B714FDA5A721043"]
+			id: "020550EC87A42A30"
+			tasks: [{
+				id: "5F36D38A463B8708"
+				item: "gtceu:bronze_brick_casing"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
 		}
 	]
 	title: "Steam Age"

@@ -8,6 +8,16 @@
 	hide_quest_until_deps_visible: true
 	icon: "create:wrench"
 	id: "586D9DC484439963"
+	images: [{
+		click: "command:/ftbquests change_progress @a complete 04FC2EA9B15A0D85"
+		dependency: "3D4CDA0CD2A9EB76"
+		height: 1.0d
+		image: "gtceu:textures/gui/icon/gregtech_logo.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 9.0d
+		y: -3.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -1698,6 +1708,7 @@
 				"14E45F12147F6F36"
 				"22A166C0303A6C2C"
 			]
+			hide_dependent_lines: true
 			id: "3D4CDA0CD2A9EB76"
 			tasks: [{
 				id: "57D46E13BC9B8833"
@@ -2033,13 +2044,15 @@
 			dependencies: ["3D4CDA0CD2A9EB76"]
 			description: ["Only check off this quest if you have Gregtech installed and if you want to go through the mod."]
 			id: "04FC2EA9B15A0D85"
+			secret: true
+			size: 0.01d
 			tasks: [{
 				id: "4CCF84B2BC0D088D"
 				title: "Enter Gregtech"
 				type: "checkmark"
 			}]
-			x: 9.0d
-			y: -3.0d
+			x: 8.94d
+			y: -2.97d
 		}
 		{
 			dependencies: ["0AC851170B41AD02"]
