@@ -3959,6 +3959,28 @@
 			x: 19.5d
 			y: -3.0d
 		}
+		{
+			dependencies: ["133BCE410E613A4F"]
+			id: "7E33454C213C8046"
+			tasks: [{
+				id: "1C65A89DD1C90329"
+				item: "minecraft:tnt"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3949B38795D8BB00"]
+			id: "2E5DA624C79171DA"
+			tasks: [{
+				id: "3663A443749C118A"
+				item: "minecraft:hopper"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.0d
+		}
 	]
 	title: "Alpha"
 }

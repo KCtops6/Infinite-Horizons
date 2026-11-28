@@ -1,4 +1,5 @@
 {
+	autofocus_id: "5613FF31490DD2A0"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "pneumaticcraft_repressurized"
@@ -15,18 +16,20 @@
 				item: "pneumaticcraft:advanced_air_compressor"
 				type: "item"
 			}]
-			x: 8.5d
-			y: 0.0d
+			x: 16.0d
+			y: -2.0d
 		}
 		{
+			dependencies: ["3C267B9B37C511C7"]
+			hide_dependent_lines: true
 			id: "11ED96C4DAD543CE"
 			tasks: [{
 				id: "55ADDB4F08D5B1C7"
 				item: "pneumaticcraft:advanced_pressure_tube"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 14.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["11ED96C4DAD543CE"]
@@ -36,10 +39,14 @@
 				item: "pneumaticcraft:advanced_liquid_compressor"
 				type: "item"
 			}]
-			x: 8.5d
-			y: 1.0d
+			x: 16.0d
+			y: -1.0d
 		}
 		{
+			dependencies: [
+				"7E33454C213C8046"
+				"3949B38795D8BB00"
+			]
 			id: "5613FF31490DD2A0"
 			rewards: [{
 				id: "24216B944BD484DB"
@@ -62,8 +69,8 @@
 		}
 		{
 			dependencies: [
-				"669A8222FF1757EA"
 				"720C13A692E9B257"
+				"51CD8BD9387D50B9"
 			]
 			hide_dependency_lines: false
 			icon: "pneumaticcraft:pressure_chamber_wall"
@@ -98,17 +105,6 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["51CD8BD9387D50B9"]
-			id: "669A8222FF1757EA"
-			tasks: [{
-				id: "160653EE1AC0FA39"
-				item: "pneumaticcraft:reinforced_bricks"
-				type: "item"
-			}]
-			x: 1.0d
 			y: 2.0d
 		}
 		{
@@ -152,8 +148,8 @@
 				item: "pneumaticcraft:air_compressor"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 1.0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -167,7 +163,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["5B6E8669D4640D6A"]
@@ -180,14 +176,14 @@
 					type: "item"
 				}
 				{
-					count: 3L
+					count: 4L
 					id: "69DCEC22FA839618"
 					item: "pneumaticcraft:refinery_output"
 					type: "item"
 				}
 			]
 			x: 5.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["720C13A692E9B257"]
@@ -197,11 +193,16 @@
 				item: "pneumaticcraft:vortex_tube"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 4.0d
+			y: -1.0d
 		}
 		{
+			dependencies: [
+				"53AA77888F21CA41"
+				"68043CF5050C7287"
+			]
 			id: "1EDEC5F0034F291F"
+			optional: true
 			tasks: [{
 				id: "4E1F04D569483889"
 				item: "pneumaticcraft:medium_tank"
@@ -220,6 +221,1403 @@
 			}]
 			x: 6.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["6B03822F97686C88"]
+			hide_dependent_lines: true
+			id: "53AA77888F21CA41"
+			tasks: [{
+				id: "4EACCEC751F48E51"
+				item: "pneumaticcraft:plastic"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53AA77888F21CA41"]
+			hide_dependent_lines: true
+			id: "0FF9DA3AE797F716"
+			tasks: [{
+				id: "366A15F156433252"
+				item: "pneumaticcraft:pneumatic_cylinder"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["53AA77888F21CA41"]
+			id: "68B44785C04836DF"
+			tasks: [{
+				id: "78E07F7E836810E7"
+				item: "pneumaticcraft:transistor"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53AA77888F21CA41"]
+			id: "0FBD4690C5EC02DC"
+			tasks: [{
+				id: "20B06BE255560F76"
+				item: "pneumaticcraft:capacitor"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3BB0DEDFC19CD4A5"]
+			id: "32A3D24F47B10136"
+			tasks: [{
+				id: "532984B0DA9C166D"
+				item: "pneumaticcraft:uv_light_box"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["53AA77888F21CA41"]
+			id: "10A33D3A6082E485"
+			tasks: [{
+				id: "116653938634A312"
+				item: "pneumaticcraft:gps_tool"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4474EAC1A6E0E0A5"]
+			hide_dependent_lines: true
+			id: "2D11021ACFE8315D"
+			tasks: [{
+				id: "13A42BEBD592220E"
+				item: "pneumaticcraft:air_canister"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2D11021ACFE8315D"
+				"10A33D3A6082E485"
+			]
+			id: "3A122DC8C6D98C11"
+			tasks: [{
+				id: "43B7271B4C56DFDF"
+				item: "pneumaticcraft:amadron_tablet"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3A122DC8C6D98C11"]
+			id: "3BB0DEDFC19CD4A5"
+			tasks: [{
+				id: "4A0C8ED195F6C685"
+				item: "pneumaticcraft:pcb_blueprint"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["45CCF0EFF47A237E"]
+			id: "1DFD3BA18046C8C4"
+			tasks: [{
+				id: "3A6A1F95B118187A"
+				item: "pneumaticcraft:etching_tank"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"32A3D24F47B10136"
+				"1DFD3BA18046C8C4"
+				"68B44785C04836DF"
+				"0FBD4690C5EC02DC"
+			]
+			icon: "pneumaticcraft:printed_circuit_board"
+			id: "158369FC13D45744"
+			tasks: [
+				{
+					id: "05AE8F3A12747F5B"
+					item: "pneumaticcraft:empty_pcb"
+					type: "item"
+				}
+				{
+					id: "43B296405985BFE9"
+					item: "pneumaticcraft:unassembled_pcb"
+					type: "item"
+				}
+				{
+					id: "50C691AE1C087E9D"
+					item: "pneumaticcraft:printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "PCB"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6B03822F97686C88"]
+			id: "45CCF0EFF47A237E"
+			tasks: [{
+				id: "2CEC81575BC16FE0"
+				item: "pneumaticcraft:etching_acid_bucket"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["158369FC13D45744"]
+			icon: "pneumaticcraft:assembly_controller"
+			id: "00A44B60DB1F10AF"
+			tasks: [
+				{
+					id: "4B0F35168A03F288"
+					item: "pneumaticcraft:assembly_controller"
+					type: "item"
+				}
+				{
+					id: "5BFACCF9FC7D0929"
+					item: "pneumaticcraft:assembly_io_unit_export"
+					type: "item"
+				}
+				{
+					id: "74C5935806AC30BD"
+					item: "pneumaticcraft:assembly_io_unit_import"
+					type: "item"
+				}
+				{
+					id: "31439FE9FEC73E7A"
+					item: "pneumaticcraft:assembly_platform"
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["00A44B60DB1F10AF"]
+			id: "639D4EAF0A33658A"
+			tasks: [{
+				id: "1A1DBED1897BEE37"
+				item: "pneumaticcraft:assembly_drill"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["00A44B60DB1F10AF"]
+			id: "43DB25E26776F051"
+			tasks: [{
+				id: "45265042F82AA363"
+				item: "pneumaticcraft:assembly_laser"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["639D4EAF0A33658A"]
+			id: "443B1605544D7163"
+			tasks: [{
+				id: "4EF9991489B1E37E"
+				item: "pneumaticcraft:assembly_program_drill"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"639D4EAF0A33658A"
+				"43DB25E26776F051"
+			]
+			id: "2A3A51C7F9B9608F"
+			tasks: [{
+				id: "311D3EA0165C4546"
+				item: "pneumaticcraft:assembly_program_drill_laser"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["43DB25E26776F051"]
+			id: "3C267B9B37C511C7"
+			tasks: [{
+				id: "6676390848EC159B"
+				item: "pneumaticcraft:assembly_program_laser"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["443B1605544D7163"]
+			icon: "pneumaticcraft:solar_compressor"
+			id: "49F3D92CE6316E24"
+			tasks: [
+				{
+					id: "71014199DF9C1335"
+					item: "pneumaticcraft:solar_wafer"
+					type: "item"
+				}
+				{
+					id: "2A72C547909FCA0F"
+					item: "pneumaticcraft:solar_cell"
+					type: "item"
+				}
+				{
+					id: "1361AB26CE4ADA2A"
+					item: "pneumaticcraft:solar_compressor"
+					type: "item"
+				}
+			]
+			title: "Solar Compressor"
+			x: 14.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["443B1605544D7163"]
+			icon: "pneumaticcraft:drill_bit_netherite"
+			id: "70BB53258600980A"
+			tasks: [
+				{
+					id: "1400AB74151C6B29"
+					item: "pneumaticcraft:unassembled_netherite_drill_bit"
+					type: "item"
+				}
+				{
+					id: "7DF430A72F56B407"
+					item: "pneumaticcraft:drill_bit_netherite"
+					type: "item"
+				}
+			]
+			title: "Netherite Drill Bit"
+			x: 13.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3C267B9B37C511C7"]
+			id: "41DD4352E3B7C458"
+			optional: true
+			tasks: [{
+				id: "7B9A44501BDD431B"
+				item: "pneumaticcraft:aphorism_tile"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["11ED96C4DAD543CE"]
+			id: "63A4C64C3F256A3C"
+			tasks: [{
+				id: "6D6A58690380A58F"
+				item: "pneumaticcraft:pneumatic_dynamo"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5613FF31490DD2A0"]
+			hide_dependent_lines: true
+			id: "6891A54F3EB04366"
+			tasks: [{
+				id: "03D27EA324515E80"
+				item: "pneumaticcraft:omnidirectional_hopper"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"11ED96C4DAD543CE"
+				"6891A54F3EB04366"
+				"2B954C67AED782DD"
+			]
+			id: "5B86C92B473BD840"
+			tasks: [{
+				id: "74FF7B457A3A9C80"
+				item: "pneumaticcraft:aerial_interface"
+				type: "item"
+			}]
+			x: 17.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0D2564F663DEC2CF"]
+			description: ["Crafting component"]
+			id: "0C2B5D4403559129"
+			tasks: [{
+				id: "1FBFE800380C3BE7"
+				item: "pneumaticcraft:turbine_blade"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0C2B5D4403559129"]
+			description: ["Crafting component"]
+			hide_dependent_lines: true
+			id: "34445068A544BEBC"
+			tasks: [{
+				id: "78C867FA5F7F0B5D"
+				item: "pneumaticcraft:turbine_rotor"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0C2B5D4403559129"]
+			id: "605DF7C278E40F73"
+			tasks: [{
+				id: "668FEB74D4153CF8"
+				item: "pneumaticcraft:flow_detector_module"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"34445068A544BEBC"
+				"05F3F354364CC3F3"
+				"143BEC2688AA14B0"
+			]
+			hide_dependent_lines: true
+			id: "601A9E41F01F5AAC"
+			tasks: [{
+				id: "0672E4FFDA99915A"
+				item: "pneumaticcraft:drone"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["158369FC13D45744"]
+			id: "05F3F354364CC3F3"
+			tasks: [{
+				id: "18269F09FEA76E1C"
+				item: "pneumaticcraft:programmer"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0D2564F663DEC2CF"]
+			hide_dependent_lines: true
+			id: "143BEC2688AA14B0"
+			tasks: [{
+				id: "0BC485BBEC41A4EA"
+				item: "pneumaticcraft:charging_station"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"601A9E41F01F5AAC"
+				"49D4B14342FAACA5"
+			]
+			hide_dependent_lines: true
+			id: "3100E2E39402C43D"
+			tasks: [{
+				id: "6FFC1C475ADF7ED7"
+				item: "pneumaticcraft:programmable_controller"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"68B44785C04836DF"
+				"10A33D3A6082E485"
+			]
+			hide_dependency_lines: true
+			id: "49D4B14342FAACA5"
+			tasks: [{
+				id: "3DE14D205A7C54D2"
+				item: "pneumaticcraft:remote"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"05F3F354364CC3F3"
+				"2E5DA624C79171DA"
+			]
+			hide_dependent_lines: true
+			id: "3B34126471AD81BF"
+			tasks: [{
+				id: "0B4ACC2B185D0881"
+				item: "pneumaticcraft:collector_drone"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["05F3F354364CC3F3"]
+			hide_dependent_lines: true
+			id: "4CEDD7E212372B74"
+			tasks: [{
+				id: "574A1B9BB2CFE195"
+				item: "pneumaticcraft:guard_drone"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["05F3F354364CC3F3"]
+			hide_dependent_lines: true
+			id: "4E0E1D8E18047DAD"
+			tasks: [{
+				id: "5C5806EBBA6A5EC2"
+				item: "pneumaticcraft:harvesting_drone"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"29CAC2665C39DA40"
+				"05F3F354364CC3F3"
+			]
+			hide_dependent_lines: true
+			id: "38DAF78723241678"
+			tasks: [{
+				id: "237CB803B98BC60D"
+				item: "pneumaticcraft:logistics_drone"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["51CD8BD9387D50B9"]
+			description: ["Crafting component"]
+			hide_dependent_lines: true
+			id: "29CAC2665C39DA40"
+			tasks: [{
+				id: "792DC929595A70CC"
+				item: "pneumaticcraft:logistics_core"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3BD9169D8125D834"
+				"34445068A544BEBC"
+			]
+			id: "6A32625B78F99FEB"
+			tasks: [{
+				id: "43BF69435AFBF862"
+				item: "pneumaticcraft:electrostatic_compressor"
+				type: "item"
+			}]
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"68043CF5050C7287"
+				"2E5DA624C79171DA"
+			]
+			id: "2F179A216C182DF1"
+			tasks: [{
+				id: "3A4B2DABF3096C87"
+				item: "pneumaticcraft:liquid_hopper"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["720C13A692E9B257"]
+			id: "6A9183990DB96BC9"
+			tasks: [{
+				id: "404CC18C5CFD177E"
+				item: "pneumaticcraft:thermal_compressor"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5613FF31490DD2A0"]
+			hide_dependent_lines: true
+			id: "41D12DFDBE4BC3F6"
+			tasks: [{
+				id: "70CEB8313B3AA521"
+				item: "pneumaticcraft:reinforced_chest"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"158369FC13D45744"
+				"41D12DFDBE4BC3F6"
+				"6891A54F3EB04366"
+			]
+			hide_dependent_lines: true
+			id: "253E83B26E23EC9C"
+			tasks: [{
+				id: "7A47C0ABB360D870"
+				item: "pneumaticcraft:smart_chest"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4474EAC1A6E0E0A5"]
+			id: "7A3965B41EE7870C"
+			tasks: [{
+				id: "1ADD8A06DF22A11B"
+				item: "pneumaticcraft:manual_compressor"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"11ED96C4DAD543CE"
+				"1EDEC5F0034F291F"
+			]
+			id: "3E8C70082303B7D9"
+			optional: true
+			tasks: [{
+				id: "51D82F44A1C07DCF"
+				item: "pneumaticcraft:large_tank"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11ED96C4DAD543CE"]
+			hide_dependent_lines: true
+			id: "3ADCB48F3D3569FA"
+			tasks: [{
+				id: "30AEE71E19A23744"
+				item: "pneumaticcraft:reinforced_air_canister"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3ADCB48F3D3569FA"
+				"3E8C70082303B7D9"
+			]
+			id: "3933E7C38AAFDBA7"
+			optional: true
+			tasks: [{
+				id: "0A667376F205C003"
+				item: "pneumaticcraft:huge_tank"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["53AA77888F21CA41"]
+			id: "3E9E31F878CA0413"
+			optional: true
+			tasks: [{
+				id: "71858CA2FFB8C4F8"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pneumaticcraft:plastic_bricks"
+					}
+				}
+				title: "Craft a \"Construction Brick\""
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["47C5D39505E97D69"]
+			id: "1896E33D4F658355"
+			tasks: [{
+				id: "1B6B445B721F3ABB"
+				item: "pneumaticcraft:kerosene_lamp"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5B6E8669D4640D6A"]
+			id: "704303A840F7C457"
+			tasks: [{
+				id: "0D324D898BC50A76"
+				item: "pneumaticcraft:heat_sink"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5B6E8669D4640D6A"]
+			id: "2F07726854D04F78"
+			tasks: [{
+				id: "34DA8728E02951D6"
+				item: "pneumaticcraft:heat_frame"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"158369FC13D45744"
+				"2D11021ACFE8315D"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "5918851B028F81BE"
+			tasks: [{
+				id: "0D023D69C9DC6603"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:pneumatic_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"158369FC13D45744"
+				"2D11021ACFE8315D"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "7E3F5F0F19CE4047"
+			tasks: [{
+				id: "1E67F0740558B965"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:pneumatic_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"158369FC13D45744"
+				"2D11021ACFE8315D"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "0A8F22EF3FB94C91"
+			tasks: [{
+				id: "13B8E28E66029FE4"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:pneumatic_leggings"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"158369FC13D45744"
+				"2D11021ACFE8315D"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "1C6B3C84B625AA4C"
+			tasks: [{
+				id: "2ADCEA45001B3484"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:pneumatic_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"5918851B028F81BE"
+				"1C6B3C84B625AA4C"
+				"601A9E41F01F5AAC"
+				"0A8F22EF3FB94C91"
+				"7E3F5F0F19CE4047"
+				"4CEDD7E212372B74"
+			]
+			id: "12D469FCE788FEB6"
+			tasks: [{
+				id: "17B54CC39430729C"
+				item: "pneumaticcraft:armor_upgrade"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5918851B028F81BE"]
+			id: "747192E7AB4358F7"
+			tasks: [{
+				id: "6AC002182CD75AD7"
+				item: "pneumaticcraft:block_tracker_upgrade"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["7E3F5F0F19CE4047"]
+			id: "5EFC038C5DE3C063"
+			tasks: [{
+				id: "38501E249F40D478"
+				item: "pneumaticcraft:charging_upgrade"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["601A9E41F01F5AAC"]
+			id: "238CD52626FC78D9"
+			tasks: [{
+				id: "791F70544E29162C"
+				item: "pneumaticcraft:chunkloader_upgrade"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["5918851B028F81BE"]
+			id: "07AB219DD6528D5A"
+			tasks: [{
+				id: "2CA959B8903A3A1A"
+				item: "pneumaticcraft:coordinate_tracker_upgrade"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"143BEC2688AA14B0"
+				"32A3D24F47B10136"
+				"253E83B26E23EC9C"
+				"79DD6B1A88CE0144"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			id: "75026D5EECBCC313"
+			tasks: [{
+				id: "30C312C067B02BDE"
+				item: "pneumaticcraft:dispenser_upgrade"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7E3F5F0F19CE4047"]
+			id: "670477827D7D27B0"
+			tasks: [{
+				id: "41314F5324DE8696"
+				item: "pneumaticcraft:elytra_upgrade"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5918851B028F81BE"]
+			id: "1170BD43B3B887E5"
+			tasks: [{
+				id: "37881DDB52AA7DB0"
+				item: "pneumaticcraft:ender_visor_upgrade"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"5918851B028F81BE"
+				"6891A54F3EB04366"
+			]
+			id: "63F6C7D11FC05225"
+			tasks: [{
+				id: "16F4A32191EC3ECC"
+				item: "pneumaticcraft:entity_tracker_upgrade"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1C6B3C84B625AA4C"]
+			id: "369FBD16C9C2156C"
+			tasks: [{
+				id: "08ACABFBE2B5E25F"
+				item: "pneumaticcraft:flippers_upgrade"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5918851B028F81BE"
+				"1C6B3C84B625AA4C"
+				"0A8F22EF3FB94C91"
+				"7E3F5F0F19CE4047"
+			]
+			dependency_requirement: "one_completed"
+			id: "6BD635E6FC49FC9A"
+			tasks: [{
+				id: "7BF1BFAA4DC6135E"
+				item: "pneumaticcraft:gilded_upgrade"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"38DAF78723241678"
+				"601A9E41F01F5AAC"
+				"3100E2E39402C43D"
+				"3B34126471AD81BF"
+			]
+			id: "2FA0684D9C1B8DEE"
+			tasks: [{
+				id: "209521B726678F36"
+				item: "pneumaticcraft:inventory_upgrade"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"5918851B028F81BE"
+				"1C6B3C84B625AA4C"
+				"0A8F22EF3FB94C91"
+				"7E3F5F0F19CE4047"
+				"38DAF78723241678"
+				"3B34126471AD81BF"
+				"601A9E41F01F5AAC"
+				"4CEDD7E212372B74"
+			]
+			hide_dependency_lines: true
+			id: "24B52BCC2056EA35"
+			tasks: [{
+				id: "3B130FFB3FADB881"
+				item: "pneumaticcraft:item_life_upgrade"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"1C6B3C84B625AA4C"
+				"5D675305DEE7EE19"
+			]
+			id: "4E1C964F55B522D1"
+			tasks: [{
+				id: "3FCBDC44251AC3C8"
+				item: "pneumaticcraft:jet_boots_upgrade_1"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4E1C964F55B522D1"]
+			id: "18CFF4DC0DB34DB8"
+			tasks: [{
+				id: "6D19813118F2541D"
+				item: "pneumaticcraft:jet_boots_upgrade_2"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["18CFF4DC0DB34DB8"]
+			id: "5A35416578827387"
+			tasks: [{
+				id: "05E14F8F823C6058"
+				item: "pneumaticcraft:jet_boots_upgrade_3"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5A35416578827387"]
+			id: "0113E425E64333BE"
+			tasks: [{
+				id: "6291CEE6A7F5E02C"
+				item: "pneumaticcraft:jet_boots_upgrade_4"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0113E425E64333BE"]
+			id: "672341229DF8A546"
+			tasks: [{
+				id: "5E85ADFFF230C7F2"
+				item: "pneumaticcraft:jet_boots_upgrade_5"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"143BEC2688AA14B0"
+				"2D11021ACFE8315D"
+			]
+			hide_dependent_lines: true
+			id: "5D675305DEE7EE19"
+			tasks: [{
+				id: "357420E3F94A09CE"
+				item: "pneumaticcraft:vortex_cannon"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"0FF9DA3AE797F716"
+				"0A8F22EF3FB94C91"
+				"5D675305DEE7EE19"
+			]
+			id: "3D9E97B976CA29B1"
+			tasks: [{
+				id: "48BBBBF6AEFCEDF1"
+				item: "pneumaticcraft:jumping_upgrade_1"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3D9E97B976CA29B1"]
+			id: "0C2CAAC80E2ECA31"
+			tasks: [{
+				id: "0DCA12809B2E9642"
+				item: "pneumaticcraft:jumping_upgrade_2"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0C2CAAC80E2ECA31"]
+			id: "13C6A973E4A36056"
+			tasks: [{
+				id: "27429353F4F3937A"
+				item: "pneumaticcraft:jumping_upgrade_3"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["13C6A973E4A36056"]
+			id: "6DDC3C962318761C"
+			tasks: [{
+				id: "00B71900D47F9316"
+				item: "pneumaticcraft:jumping_upgrade_4"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"253E83B26E23EC9C"
+				"7E3F5F0F19CE4047"
+				"3B34126471AD81BF"
+				"601A9E41F01F5AAC"
+			]
+			id: "0209E4394B49E82F"
+			tasks: [{
+				id: "6FDBA90CEE434B02"
+				item: "pneumaticcraft:magnet_upgrade"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"601A9E41F01F5AAC"
+				"4CEDD7E212372B74"
+			]
+			id: "698EE0F5E96BEA18"
+			tasks: [{
+				id: "071ED54510B555DE"
+				item: "pneumaticcraft:minigun_upgrade"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["5918851B028F81BE"]
+			id: "547528F13F3B5EDC"
+			tasks: [{
+				id: "2117D62A44CD27B9"
+				item: "pneumaticcraft:night_vision_upgrade"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"5918851B028F81BE"
+				"1C6B3C84B625AA4C"
+				"0A8F22EF3FB94C91"
+				"7E3F5F0F19CE4047"
+			]
+			id: "5692F8B4E912FDED"
+			tasks: [{
+				id: "0124C5CC0B7F6BB2"
+				item: "pneumaticcraft:radiation_shielding_upgrade"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7E3F5F0F19CE4047"
+				"601A9E41F01F5AAC"
+				"4CEDD7E212372B74"
+			]
+			id: "5DBF466C2D0DA27A"
+			tasks: [{
+				id: "59DCDFB3C2DB98C9"
+				item: "pneumaticcraft:range_upgrade"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5918851B028F81BE"]
+			id: "1D203552583CC725"
+			tasks: [{
+				id: "7AF35B6E7BEDD6F9"
+				item: "pneumaticcraft:scuba_upgrade"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["5918851B028F81BE"]
+			id: "672E9C7B404ABC6D"
+			tasks: [{
+				id: "2052F7D89B196D34"
+				item: "pneumaticcraft:search_upgrade"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["720C13A692E9B257"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "3624F6A566E96913"
+			tasks: [{
+				id: "70247DD04D50612A"
+				item: "pneumaticcraft:security_upgrade"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["720C13A692E9B257"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "75E2B4393B98DEF7"
+			tasks: [{
+				id: "6CEB978768289B1A"
+				item: "pneumaticcraft:speed_upgrade"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"38DAF78723241678"
+				"3B34126471AD81BF"
+				"4E0E1D8E18047DAD"
+				"4CEDD7E212372B74"
+			]
+			id: "5064C3C6A30C1834"
+			tasks: [{
+				id: "1BA610F21AB49039"
+				item: "pneumaticcraft:standby_upgrade"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1C6B3C84B625AA4C"]
+			id: "299E95DBC6671DB9"
+			tasks: [{
+				id: "30A28D4C86FB6073"
+				item: "pneumaticcraft:stomp_upgrade"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["720C13A692E9B257"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "08F32BE17CD16CED"
+			tasks: [{
+				id: "1BDA3555B8136EF7"
+				item: "pneumaticcraft:volume_upgrade"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0FF9DA3AE797F716"
+				"68DBB287F26E458A"
+			]
+			icon: "pneumaticcraft:pneumatic_door"
+			id: "7DFB6A56956E9886"
+			tasks: [
+				{
+					id: "23BC2BECBFCC7BDF"
+					item: "pneumaticcraft:pneumatic_door_base"
+					type: "item"
+				}
+				{
+					id: "28945FCB3FAE553F"
+					item: "pneumaticcraft:pneumatic_door"
+					type: "item"
+				}
+			]
+			title: "Pneumatic Door"
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"34445068A544BEBC"
+				"158369FC13D45744"
+			]
+			id: "68DBB287F26E458A"
+			tasks: [{
+				id: "61348803F774F95F"
+				item: "pneumaticcraft:security_station"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0FC41D5A71F85A36"
+				"53AA77888F21CA41"
+			]
+			id: "0C9586F52AF08597"
+			tasks: [{
+				id: "1EA26A00518715CA"
+				item: "pneumaticcraft:sentry_turret"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["143BEC2688AA14B0"]
+			id: "0FC41D5A71F85A36"
+			tasks: [{
+				id: "3D0BA4238F5C430B"
+				item: "pneumaticcraft:minigun"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0FC41D5A71F85A36"]
+			id: "6279AC846EF07984"
+			tasks: [{
+				id: "539ACFE5D4F9CB72"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:gun_ammo"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6279AC846EF07984"]
+			id: "37CD98A711B48B95"
+			tasks: [{
+				id: "7CA97BDB257858C6"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:gun_ammo_ap"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6279AC846EF07984"]
+			id: "7293B22C849366BC"
+			tasks: [{
+				id: "57CFE1BE8100083F"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:gun_ammo_explosive"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6279AC846EF07984"]
+			id: "407739CA3DB2E445"
+			tasks: [{
+				id: "2D1D1D8715C94A38"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:gun_ammo_freezing"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6279AC846EF07984"]
+			id: "0CF947EC08D3073E"
+			tasks: [{
+				id: "4F75722A7A66E917"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:gun_ammo_incendiary"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6279AC846EF07984"]
+			id: "2B57D87A21D48839"
+			tasks: [{
+				id: "554549AF125C3068"
+				item: {
+					Count: 1
+					id: "pneumaticcraft:gun_ammo_weighted"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.5d
 		}
 	]
 	title: "PneumaticCraft"
