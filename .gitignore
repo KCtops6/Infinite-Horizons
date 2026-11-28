@@ -157,3 +157,5 @@ config/allayinajar-common.toml
 config/serilum/treeharvester.json
 config/serilum/treeharvester/
 config/pneumaticcraft*
+config/projectexpansion/client.toml
+config/ProjectE/mapping.toml
