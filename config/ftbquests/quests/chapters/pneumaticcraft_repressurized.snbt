@@ -1,0 +1,226 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pneumaticcraft_repressurized"
+	group: "126A1C64F6AE129F"
+	id: "262D309BA0F8358A"
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["11ED96C4DAD543CE"]
+			id: "3BD9169D8125D834"
+			tasks: [{
+				id: "5D6266F1EC5F9BA0"
+				item: "pneumaticcraft:advanced_air_compressor"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			id: "11ED96C4DAD543CE"
+			tasks: [{
+				id: "55ADDB4F08D5B1C7"
+				item: "pneumaticcraft:advanced_pressure_tube"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11ED96C4DAD543CE"]
+			id: "4EF6FDE31EEF3134"
+			tasks: [{
+				id: "485EC20EC29C0682"
+				item: "pneumaticcraft:advanced_liquid_compressor"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			id: "5613FF31490DD2A0"
+			rewards: [{
+				id: "24216B944BD484DB"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "pneumaticcraft:book"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E9894B7901A5B2C"
+				item: "pneumaticcraft:ingot_iron_compressed"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"669A8222FF1757EA"
+				"720C13A692E9B257"
+			]
+			hide_dependency_lines: false
+			icon: "pneumaticcraft:pressure_chamber_wall"
+			id: "0D2564F663DEC2CF"
+			tasks: [
+				{
+					id: "2BCC4683ABA77493"
+					item: "pneumaticcraft:pressure_chamber_wall"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2ECC2DE68D969413"
+					item: "pneumaticcraft:pressure_chamber_interface"
+					type: "item"
+				}
+				{
+					id: "0C9B3CBCCA4509ED"
+					item: "pneumaticcraft:pressure_chamber_valve"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5613FF31490DD2A0"]
+			id: "51CD8BD9387D50B9"
+			tasks: [{
+				id: "54572F5379F7A22D"
+				item: "pneumaticcraft:reinforced_stone"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51CD8BD9387D50B9"]
+			id: "669A8222FF1757EA"
+			tasks: [{
+				id: "160653EE1AC0FA39"
+				item: "pneumaticcraft:reinforced_bricks"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B6E8669D4640D6A"]
+			id: "79DD6B1A88CE0144"
+			tasks: [{
+				id: "4E082E94034341FB"
+				item: "pneumaticcraft:thermopneumatic_processing_plant"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5613FF31490DD2A0"]
+			id: "68043CF5050C7287"
+			tasks: [{
+				id: "2A6B3ECDC6374B78"
+				item: "pneumaticcraft:small_tank"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5613FF31490DD2A0"]
+			id: "4474EAC1A6E0E0A5"
+			tasks: [{
+				id: "625575824ACCAA7B"
+				item: "pneumaticcraft:pressure_tube"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4474EAC1A6E0E0A5"]
+			id: "720C13A692E9B257"
+			tasks: [{
+				id: "665286DE9168F2CC"
+				item: "pneumaticcraft:air_compressor"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"720C13A692E9B257"
+				"68043CF5050C7287"
+			]
+			id: "372E0C74FADC13D0"
+			tasks: [{
+				id: "506AEB70BDB0FB7C"
+				item: "pneumaticcraft:liquid_compressor"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B6E8669D4640D6A"]
+			icon: "pneumaticcraft:refinery"
+			id: "47C5D39505E97D69"
+			tasks: [
+				{
+					id: "37E32783674DBED4"
+					item: "pneumaticcraft:refinery"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "69DCEC22FA839618"
+					item: "pneumaticcraft:refinery_output"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["720C13A692E9B257"]
+			id: "5B6E8669D4640D6A"
+			tasks: [{
+				id: "0BB0859051DF1DA0"
+				item: "pneumaticcraft:vortex_tube"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "1EDEC5F0034F291F"
+			tasks: [{
+				id: "4E1F04D569483889"
+				item: "pneumaticcraft:medium_tank"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79DD6B1A88CE0144"]
+			id: "6B03822F97686C88"
+			tasks: [{
+				id: "5751068EA0414D53"
+				item: "pneumaticcraft:plastic_bucket"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+	]
+	title: "PneumaticCraft"
+}
