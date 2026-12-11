@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "delta_2"
 	group: "6F4C25734B575319"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
 	icon: "kubejs:trial_core"
 	id: "24A68DDB836D8E9E"
 	images: [{

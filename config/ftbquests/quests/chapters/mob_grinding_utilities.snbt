@@ -9,6 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["3949B38795D8BB00"]
 			id: "59050EEE06091B5C"
 			tasks: [{
 				id: "68AC2881F4B4CD82"
@@ -102,6 +103,10 @@
 			y: 1.0d
 		}
 		{
+			dependencies: [
+				"2E5DA624C79171DA"
+				"0A87B874851CD1B0"
+			]
 			id: "139022785A20D2A5"
 			tasks: [{
 				id: "379AC8DA9B25A716"
@@ -223,6 +228,7 @@
 			y: 6.0d
 		}
 		{
+			dependencies: ["2A0BC15D7F6B3A62"]
 			id: "4CFF6DFC249B8238"
 			tasks: [{
 				id: "2C24BB2AB8134664"
@@ -233,6 +239,7 @@
 			y: 1.0d
 		}
 		{
+			dependencies: ["1584AEAD06AB2580"]
 			id: "28DB630DBE4AC381"
 			tasks: [{
 				id: "19BA2F7DA83E6078"
@@ -243,6 +250,11 @@
 			y: 0.0d
 		}
 		{
+			dependencies: [
+				"02AF8D363D8A7406"
+				"3949B38795D8BB00"
+				"700D0FB31E0D600E"
+			]
 			id: "2FB8E038FD9F7E98"
 			tasks: [{
 				id: "75F13406EB89EB8F"
@@ -288,6 +300,7 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["700D0FB31E0D600E"]
 			id: "0123131BC5DC865C"
 			tasks: [{
 				id: "57348663CF0839D4"
@@ -298,6 +311,7 @@
 			y: 4.0d
 		}
 		{
+			dependencies: ["700D0FB31E0D600E"]
 			id: "64D09F71954E7AEB"
 			optional: true
 			tasks: [{

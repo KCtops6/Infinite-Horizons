@@ -9,6 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["700D0FB31E0D600E"]
 			id: "6BAA1667BAB410FA"
 			tasks: [{
 				id: "0E869236465BBFD0"

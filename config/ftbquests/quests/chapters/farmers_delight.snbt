@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "farmers_delight"
 	group: "126A1C64F6AE129F"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
 	icon: {
 		Count: 1
 		id: "farmersdelight:iron_knife"
@@ -15,6 +18,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["1095B567B96DDCF3"]
 			id: "40B61B7B1FA9942B"
 			rewards: [{
 				id: "3AC849CA026D24E8"

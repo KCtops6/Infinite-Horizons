@@ -140,6 +140,10 @@
 			y: -4.0d
 		}
 		{
+			dependencies: [
+				"6FA8020428F81FF4"
+				"117EB10B8280C132"
+			]
 			id: "0D2ADF20DF2E9C12"
 			tasks: [{
 				id: "1D4C4CF8ED8A8E92"

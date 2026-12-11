@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "ender_io"
 	group: "126A1C64F6AE129F"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
 	icon: "enderio:ender_resonator"
 	id: "748CB85047FCA19D"
 	order_index: 8
@@ -836,6 +839,12 @@
 			y: 3.0d
 		}
 		{
+			dependencies: [
+				"7346B2575CDE9374"
+				"513D936FBE83EC2D"
+				"700D0FB31E0D600E"
+				"16FF45A0DFD4BF0A"
+			]
 			id: "4DF9E51604FF4933"
 			tasks: [{
 				id: "2722415DA9D2AA8B"

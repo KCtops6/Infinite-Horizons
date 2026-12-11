@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "psi"
 	group: "6F4C25734B575319"
+	hide_quest_until_deps_visible: true
 	icon: "projecte:transmutation_tablet"
 	id: "590A8853A49E43AD"
 	order_index: 5
@@ -105,6 +106,7 @@
 			y: 1.0d
 		}
 		{
+			dependencies: ["722C7C33D23EB25A"]
 			id: "5AAAD1DDC988FADA"
 			tasks: [{
 				id: "2BC2EC4A47943040"
@@ -115,6 +117,7 @@
 			y: -4.0d
 		}
 		{
+			dependencies: ["722C7C33D23EB25A"]
 			id: "05FA28EEE74C697A"
 			tasks: [{
 				id: "6AFBEF57EE2B95D1"
@@ -125,6 +128,7 @@
 			y: -4.0d
 		}
 		{
+			dependencies: ["722C7C33D23EB25A"]
 			id: "6AB10A11978DC286"
 			tasks: [{
 				id: "0FFF6283B87F35D2"

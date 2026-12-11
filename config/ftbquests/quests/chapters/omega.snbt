@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "omega"
 	group: "6F4C25734B575319"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
 	icon: "minecraft:nether_star"
 	id: "7FC5992E6E109C96"
 	order_index: 6
@@ -25,6 +28,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["722C7C33D23EB25A"]
 			description: ["Infinitium is a pack-specific late-game material and one of the key progression items in this modpack. It is used for several important endgame crafting goals, so do not treat it as a trivial reward."]
 			id: "2C884CE1513AD930"
 			rewards: [
@@ -186,6 +190,11 @@
 			y: 3.0d
 		}
 		{
+			dependencies: [
+				"2C884CE1513AD930"
+				"26ADA056EE6C5951"
+			]
+			hide_dependency_lines: true
 			id: "3698AEF2511597CC"
 			tasks: [{
 				id: "1D4AF7B2F8A07102"
@@ -573,6 +582,11 @@
 			y: -2.0d
 		}
 		{
+			dependencies: [
+				"2C884CE1513AD930"
+				"26ADA056EE6C5951"
+			]
+			hide_dependency_lines: true
 			id: "23064C079D2679F5"
 			tasks: [{
 				id: "6FB82AE4EE77DF45"
@@ -874,6 +888,7 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["26ADA056EE6C5951"]
 			id: "0690EFEB771DDDB1"
 			tasks: [{
 				id: "5B46C612316034E0"
@@ -990,6 +1005,8 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["2C884CE1513AD930"]
+			hide_dependency_lines: true
 			id: "40AF5BF7698F93C0"
 			tasks: [{
 				id: "0CEDC4CCA1DFDB56"

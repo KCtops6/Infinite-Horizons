@@ -3981,6 +3981,17 @@
 			x: 10.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["1095B567B96DDCF3"]
+			id: "117EB10B8280C132"
+			tasks: [{
+				id: "5D26A2A3FC635752"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
 	]
 	title: "Alpha"
 }

@@ -8,6 +8,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["1095B567B96DDCF3"]
 			icon: "occultism:datura"
 			id: "5B1DAADF15E0C9A0"
 			tasks: [

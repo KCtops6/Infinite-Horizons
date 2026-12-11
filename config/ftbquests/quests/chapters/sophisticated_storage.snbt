@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "sophisticated_storage"
 	group: "126A1C64F6AE129F"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
 	icon: {
 		Count: 1
 		id: "sophisticatedstorage:barrel"
@@ -15,6 +18,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["3949B38795D8BB00"]
 			id: "741087D44FD597EE"
 			tasks: [{
 				id: "0B1FB2596B55B23D"
@@ -483,6 +487,7 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["117EB10B8280C132"]
 			description: ["Not as necessary compared to a traditional overworld where you need to explore more, but still has useful upgrades."]
 			id: "27867F871BF6CA62"
 			tasks: [{
