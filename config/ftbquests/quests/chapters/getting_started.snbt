@@ -3,7 +3,32 @@
 	default_quest_shape: ""
 	filename: "getting_started"
 	group: "347D8BCADE6C05D9"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
 	id: "0447F95F50B94065"
+	images: [
+		{
+			alpha: 100
+			dependency: "719E9DF28F7C54E2"
+			height: 4.0d
+			image: "gtceu:block/casings/steam/bricked_bronze/top"
+			rotation: 0.0d
+			width: 4.0d
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			alpha: 100
+			dependency: "4327FC8D93C1D35E"
+			height: 4.0d
+			image: "gtceu:block/casings/steam/bricked_steel/top"
+			rotation: 0.0d
+			width: 4.0d
+			x: 16.0d
+			y: -0.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -66,8 +91,8 @@
 				item: "gtceu:lp_steam_compressor"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -1.5d
+			x: 5.0d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -194,8 +219,8 @@
 				item: "gtceu:lp_steam_alloy_smelter"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -0.5d
+			x: 5.5d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -278,7 +303,7 @@
 				item: "gtceu:lp_steam_extractor"
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: -1.5d
 		}
 		{
@@ -336,7 +361,7 @@
 				item: "gtceu:lp_steam_macerator"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6.5d
 			y: -1.5d
 		}
 		{
@@ -353,7 +378,7 @@
 				item: "gtceu:lp_steam_forge_hammer"
 				type: "item"
 			}]
-			x: 5.0d
+			x: 6.0d
 			y: -0.5d
 		}
 		{
@@ -370,7 +395,7 @@
 				item: "gtceu:lp_steam_furnace"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 7.0d
 			y: -0.5d
 		}
 		{
@@ -387,7 +412,7 @@
 				item: "gtceu:lp_steam_rock_crusher"
 				type: "item"
 			}]
-			x: 5.0d
+			x: 6.5d
 			y: 0.5d
 		}
 		{
@@ -559,8 +584,8 @@
 				}
 				type: "item"
 			}]
-			x: 11.0d
-			y: 4.0d
+			x: 13.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -573,8 +598,8 @@
 				item: "gtceu:copper_single_wire"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.5d
+			x: 11.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -589,8 +614,8 @@
 				item: "infinite_resources:copper_plate"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 3.5d
+			x: 10.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6864C12C59C8144C"]
@@ -600,8 +625,8 @@
 				item: "gtceu:fine_copper_wire"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 3.5d
+			x: 12.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -615,8 +640,8 @@
 				item: "infinite_resources:bronze_rod"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 4.5d
+			x: 12.0d
+			y: 5.5d
 		}
 		{
 			dependencies: [
@@ -642,6 +667,350 @@
 			}]
 			x: 6.0d
 			y: -4.0d
+		}
+		{
+			dependencies: ["689912EEE1694DCE"]
+			hide_dependency_lines: true
+			id: "641851E3FB561B08"
+			tasks: [{
+				id: "6EF8361BC39EDF2A"
+				item: "gtceu:hp_steam_solid_boiler"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4327FC8D93C1D35E"]
+			id: "049CA609FEE78D93"
+			tasks: [{
+				id: "6BBF063F7A53BBB3"
+				item: "gtceu:hp_steam_liquid_boiler"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"3BBB55C5B2918BB1"
+				"01D5CBDD2041485E"
+			]
+			hide_dependency_lines: true
+			id: "4327FC8D93C1D35E"
+			tasks: [{
+				id: "784FC18F2B599DD9"
+				item: "gtceu:steel_brick_casing"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4CCF84B2BC0D088D"]
+			description: ["You can obtain your first &lwrought iron&r by &osmelting&r &liron nuggets&r in a furnace and combining them to form their respective &lingot&r."]
+			hide_dependent_lines: true
+			icon: "gtceu:wrought_iron_ingot"
+			id: "3BBB55C5B2918BB1"
+			rewards: [
+				{
+					id: "100BA14FF40683A4"
+					item: "gtceu:wrought_iron_ingot"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					count: 3
+					id: "547AEDF8AD4E9172"
+					item: "gtceu:wrought_iron_nugget"
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F4886F703D0524E"
+					item: "gtceu:wrought_iron_nugget"
+					type: "item"
+				}
+				{
+					id: "7C9799D13C0BA8AD"
+					item: "gtceu:wrought_iron_ingot"
+					type: "item"
+				}
+			]
+			title: "Wrought Iron"
+			x: 15.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"4792983A2457904D"
+				"4327FC8D93C1D35E"
+			]
+			id: "02B1704675607A6C"
+			tasks: [{
+				id: "4FA996F058B4B41B"
+				item: "gtceu:hp_steam_solar_boiler"
+				type: "item"
+			}]
+			x: 17.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"689912EEE1694DCE"
+				"0B0664C08BB997BB"
+			]
+			hide_dependency_lines: true
+			id: "4792983A2457904D"
+			tasks: [{
+				id: "34F6AD53E5B8B637"
+				item: "gtceu:steel_small_fluid_pipe"
+				type: "item"
+			}]
+			x: 17.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"689912EEE1694DCE"
+				"26CF31D9853FC630"
+				"2E23921268DF339F"
+			]
+			hide_dependency_lines: true
+			id: "64C5DC8B2F32D5DA"
+			tasks: [{
+				id: "260FC22D24C6C0A5"
+				item: "gtceu:hp_steam_extractor"
+				type: "item"
+			}]
+			x: 15.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3B2A699613CA7763"]
+			id: "181E96B11D3F293A"
+			tasks: [{
+				id: "33A062CA74CDE917"
+				item: "gtceu:tin_alloy_ingot"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6F5E472198235651"
+				"0B0664C08BB997BB"
+			]
+			hide_dependent_lines: true
+			id: "2E23921268DF339F"
+			tasks: [{
+				id: "53544AA8CA19CD54"
+				item: "gtceu:tin_alloy_small_fluid_pipe"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["181E96B11D3F293A"]
+			id: "6F5E472198235651"
+			tasks: [{
+				id: "5C168D46625C4CDE"
+				item: "gtceu:tin_alloy_plate"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3BBB55C5B2918BB1"
+				"47E9374FF7B69B0B"
+			]
+			id: "01D5CBDD2041485E"
+			tasks: [{
+				id: "29C418789ACE6C7E"
+				item: "gtceu:wrought_iron_plate"
+				type: "item"
+			}]
+			x: 16.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"2E23921268DF339F"
+				"336302EB02A1D8FF"
+				"01D5CBDD2041485E"
+			]
+			hide_dependency_lines: true
+			id: "17DBD9E75417BF74"
+			tasks: [{
+				id: "18EF37454D45B444"
+				item: "gtceu:hp_steam_macerator"
+				type: "item"
+			}]
+			x: 16.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"689912EEE1694DCE"
+				"2E23921268DF339F"
+				"01D5CBDD2041485E"
+				"223DB95E20E8C6C6"
+			]
+			hide_dependency_lines: true
+			id: "60C73A714DE2FECE"
+			tasks: [{
+				id: "47187E36ACD8C284"
+				item: "gtceu:hp_steam_compressor"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"689912EEE1694DCE"
+				"2E23921268DF339F"
+				"01D5CBDD2041485E"
+				"35204F4DDAC73824"
+			]
+			hide_dependency_lines: true
+			id: "34F1977819CE42D5"
+			tasks: [{
+				id: "1C5E824EE12E85C5"
+				item: "gtceu:hp_steam_forge_hammer"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"689912EEE1694DCE"
+				"2E23921268DF339F"
+				"69FA6EF44ADB1DA1"
+				"01D5CBDD2041485E"
+			]
+			hide_dependency_lines: true
+			id: "2D557C61359BFBB9"
+			tasks: [{
+				id: "3B56845CE284FBE9"
+				item: "gtceu:hp_steam_furnace"
+				type: "item"
+			}]
+			x: 17.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"689912EEE1694DCE"
+				"2E23921268DF339F"
+				"4792983A2457904D"
+				"3B2A699613CA7763"
+			]
+			hide_dependency_lines: true
+			id: "1E14A0C8A85EAD88"
+			tasks: [{
+				id: "5E15B5A797D580AB"
+				item: "gtceu:hp_steam_alloy_smelter"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"439B6FD2BEED6655"
+				"32BFA2126FED0AF7"
+				"0A50A5A888824554"
+			]
+			hide_dependency_lines: true
+			id: "0857F67AF9A0D822"
+			tasks: [{
+				id: "64FF41E200B0533F"
+				item: "gtceu:hp_steam_miner"
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["755313D357781AD2"]
+			id: "439B6FD2BEED6655"
+			tasks: [{
+				id: "475921FB2B709895"
+				item: "gtceu:small_gear_casting_mold"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0B0664C08BB997BB"
+				"6F5E472198235651"
+			]
+			id: "0A50A5A888824554"
+			tasks: [{
+				id: "579C312CC1F4055C"
+				item: "gtceu:tin_alloy_normal_fluid_pipe"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3BBB55C5B2918BB1"
+				"0BB3BDED7034713C"
+			]
+			id: "11595F6F05160B3F"
+			optional: true
+			size: 0.5d
+			tasks: [{
+				id: "4705E090199A0573"
+				item: "mysticalagriculture:wrought_iron_seeds"
+				type: "item"
+			}]
+			x: 15.5d
+			y: -6.25d
+		}
+		{
+			dependencies: [
+				"181E96B11D3F293A"
+				"0BB3BDED7034713C"
+			]
+			id: "38EE6386C47E6EE2"
+			optional: true
+			size: 0.5d
+			tasks: [{
+				id: "3ABDE10396F30568"
+				item: "mysticalagriculture:tin_alloy_seeds"
+				type: "item"
+			}]
+			x: 4.75d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5ACDC2C1AD2DC18D"
+				"0BB3BDED7034713C"
+			]
+			id: "3B9301F739D6EE04"
+			optional: true
+			size: 0.5d
+			tasks: [{
+				id: "35FF340AF5B24135"
+				item: "mysticalagriculture:red_alloy_seeds"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -0.75d
 		}
 	]
 	title: "Steam Age"
